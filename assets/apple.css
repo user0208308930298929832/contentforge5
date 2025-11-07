@@ -1,0 +1,14 @@
+
+<style>
+:root{--bg:#FFFFFF;--bg2:#F5F5F7;--text:#1C1C1E;--accent:#007AFF;--shadow:0 6px 24px rgba(0,0,0,.06);--radius:16px}
+html,body,.stApp{background:var(--bg)!important;color:var(--text)!important}
+[data-testid="stSidebar"]{background:var(--bg2)!important;box-shadow:var(--shadow)}
+.cf-card{background:#fff;border:1px solid #EEE;border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin:10px 0}
+.cf-kpi{display:inline-block;min-width:170px;background:#fff;border:1px solid #EEE;border-radius:12px;box-shadow:var(--shadow);padding:10px 12px;margin:6px 6px 6px 0}
+.cf-badge{display:inline-block;background:#E9F2FF;color:#0A66FF;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+.cf-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.cf-day{background:#fff;border:1px solid #EEE;border-radius:12px;min-height:120px;padding:10px;box-shadow:var(--shadow)}
+.cf-day h5{margin:0 0 6px 0;font-size:13px;opacity:.8}
+.cf-pill{display:block;background:#F0F7FF;color:#0A66FF;border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}
+.stButton>button{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:8px 14px}
+</style>
